@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Unraid plugins by Yurij Mikhalevich, starting with rclip, an image search for the terminal. Ask for help or report problems in each app's GitHub issues.</Profile>
+  <Icon>https://raw.githubusercontent.com/yurijmikhalevich/rclip/main/resources/icon-512.png</Icon>
+  <WebPage>https://github.com/yurijmikhalevich/unraid-apps</WebPage>
+</CommunityApplications>
