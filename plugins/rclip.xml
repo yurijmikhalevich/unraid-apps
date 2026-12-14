@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Plugin>
   <Name>rclip</Name>
-  <Overview>grep for images – local, offline image search for the terminal. Find photos on your array by describing them, like "cat on a sofa", or with an example image. rclip runs on your server and keeps its model and indexes in /mnt/user/appdata/rclip, so it only runs while the array is started.</Overview>
+  <Overview>grep for images – local, offline image search for the terminal. Find photos on your server by describing them, like "cat on a sofa", or with an example image. rclip keeps its model and indexes in /mnt/user/appdata/rclip.</Overview>
   <!-- must match the pluginURL in rclip.plg -->
   <PluginURL>https://github.com/yurijmikhalevich/rclip/releases/latest/download/rclip.plg</PluginURL>
   <PluginAuthor>Yurij Mikhalevich</PluginAuthor>
