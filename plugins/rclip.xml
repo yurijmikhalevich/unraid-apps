@@ -6,7 +6,7 @@
   <PluginURL>https://github.com/yurijmikhalevich/rclip/releases/latest/download/rclip.plg</PluginURL>
   <PluginAuthor>Yurij Mikhalevich</PluginAuthor>
   <Project>https://github.com/yurijmikhalevich/rclip</Project>
-  <Support>https://github.com/yurijmikhalevich/rclip/issues</Support>
+  <Support>https://forums.unraid.net/topic/201669-plugin-rclip-search-your-photos-by-whats-in-them/</Support>
   <Category>MediaApp:Photos Tools:Utilities</Category>
   <Icon>https://raw.githubusercontent.com/yurijmikhalevich/rclip/main/resources/icon-512.png</Icon>
   <License>MIT</License>
